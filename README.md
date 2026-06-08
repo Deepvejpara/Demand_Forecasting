@@ -128,12 +128,6 @@ Final Clean Dataset ✅
 * Deploy dashboard (Power BI / Tableau)
 * Perform predictive analytics
 
----
-
-## 🤝 Connect With Me
-
-* 💼 LinkedIn: (Add your link)
-* 💻 GitHub: (Add your profile link)
 
 ---
 
